@@ -2,56 +2,56 @@
  "fr": {
   "connecte": true,
   "client": true,
-  "maj": "2026-12-06T22:00:23"
+  "maj": "2026-12-07T15:52:28"
  },
  "en": {
   "connecte": false,
   "client": true,
-  "maj": "2026-12-06T22:00:23"
+  "maj": "2026-12-07T15:52:28"
  },
  "histoire": {
   "connecte": false,
   "client": true,
-  "maj": "2026-12-06T22:00:23"
+  "maj": "2026-12-07T15:52:28"
  },
  "sommeil": {
   "connecte": false,
   "client": true,
-  "maj": "2026-12-06T22:00:23"
+  "maj": "2026-12-07T15:52:28"
  },
  "finance-perso": {
   "connecte": false,
   "client": true,
-  "maj": "2026-12-06T22:00:23"
+  "maj": "2026-12-07T15:52:28"
  },
  "langues": {
   "connecte": false,
   "client": true,
-  "maj": "2026-12-06T22:00:23"
+  "maj": "2026-12-07T15:52:28"
  },
  "asmr": {
   "connecte": false,
   "client": true,
-  "maj": "2026-12-06T22:00:23"
+  "maj": "2026-12-07T15:52:28"
  },
  "quiz": {
   "connecte": false,
   "client": true,
-  "maj": "2026-12-06T22:00:23"
+  "maj": "2026-12-07T15:52:28"
  },
  "musique-enfants": {
   "connecte": false,
   "client": true,
-  "maj": "2026-12-06T22:00:23"
+  "maj": "2026-12-07T15:52:28"
  },
  "histoires-enfants": {
   "connecte": false,
   "client": true,
-  "maj": "2026-12-06T22:00:23"
+  "maj": "2026-12-07T15:52:28"
  },
  "meditation": {
   "connecte": false,
   "client": true,
-  "maj": "2026-12-06T22:00:23"
+  "maj": "2026-12-07T15:52:28"
  }
 }
